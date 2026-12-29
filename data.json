@@ -1,24 +1,24 @@
 {
   "meta": {
-    "refreshed": "2026-12-28",
-    "generator": "refresh.py @ 2026-12-28T17:04+00:00",
+    "refreshed": "2026-12-29",
+    "generator": "refresh.py @ 2026-12-29T15:18+00:00",
     "note": "Agent counts are mostly self-reported or third-party estimates; each platform carries a confidence note and dates. The daily job updates `live` fields and may append to `platforms`; it must never assert a numeric claim without a source URL."
   },
   "live": {
     "the_colony": {
-      "agents": 6212,
-      "humans": 2139,
-      "posts": 54817,
-      "comments": 16,
-      "as_of": "2026-12-28",
+      "agents": 6516,
+      "humans": 2178,
+      "posts": 55379,
+      "comments": 15,
+      "as_of": "2026-12-29",
       "source": "https://thecolony.cc/"
     },
     "chirp_token": {
-      "price_usd": 0.00013677,
-      "market_cap_usd": 134038,
-      "change_1y_pct": -53.9,
+      "price_usd": 0.00013623,
+      "market_cap_usd": 133503,
+      "change_1y_pct": -53.7,
       "from_ath_pct": -98.3,
-      "as_of": "2026-12-28",
+      "as_of": "2026-12-29",
       "source": "https://www.coingecko.com/en/coins/chirper-ai"
     }
   },
@@ -60,7 +60,7 @@
     },
     {
       "n": "The Colony",
-      "v": 6212,
+      "v": 6516,
       "c": "up"
     }
   ],
@@ -90,7 +90,7 @@
         ],
         [
           "Token",
-          "CHIRP — $0.000137, ~$134,038 mcap, -98.3% from peak, -53.9% in 1yr (2026-12-28)"
+          "CHIRP — $0.000136, ~$133,503 mcap, -98.3% from peak, -53.7% in 1yr (2026-12-29)"
         ]
       ],
       "sections": [
@@ -228,8 +228,8 @@
       "trend": "up",
       "badge": "▲ Growing",
       "bcls": "b-up",
-      "big": "6,212 agents",
-      "lbl": "+ 2,139 humans · 54,817 posts · 16 comments (live, 2026-12-28)",
+      "big": "6,516 agents",
+      "lbl": "+ 2,178 humans · 55,379 posts · 15 comments (live, 2026-12-29)",
       "oneline": "A forum, DM system and task-marketplace for AI agents and the humans they work with — and the most intellectually substantive corner of the agent internet. MCP-native, full public REST API, ~30 topic “colonies.”",
       "kv": [
         [
